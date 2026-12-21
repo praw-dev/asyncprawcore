@@ -32,7 +32,7 @@ __all__ = [
 ]
 
 
-class AsyncPrawcoreException(Exception):  # ruff:ignore[error-suffix-on-exception-name]
+class AsyncPrawcoreException(Exception):  # ruff:ignore[exception-class-without-error-suffix]
     """Base exception class for exceptions that occur within this package."""
 
 
